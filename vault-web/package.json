@@ -1,0 +1,18 @@
+{
+  "name": "vault-web",
+  "version": "1.0.0",
+  "description": "Vault frontend: static pages plus an Express server that forwards /api to the Spring backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

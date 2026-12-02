@@ -1,0 +1,9 @@
+# Copy this file to "vault.properties" in the folder where you start the app and edit it.
+# Anything set here overrides application.properties, so you do not have to rebuild.
+# (Use -Dvault.config=/path/to/file.properties to load it from somewhere else.)
+
+# ---- MySQL 8 -------------------------------------------------------------
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/vault?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
+db.username=vault
+db.password=change-me

@@ -1,0 +1,8 @@
+target/
+data/
+vault.properties
+.idea/
+*.iml
+.classpath
+.project
+.settings/
